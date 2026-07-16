@@ -2040,36 +2040,36 @@
     function loadScenarios() {
       const scenarios = [
         {
-          title: 'CEO Fraud Email',
+          title: 'Мошенническое электронное письмо от генерального директора',
           type: 'email',
-          description: 'You receive this email from "CEO@yourcompany-ceo.net": "I need you to urgently purchase $5000 in gift cards for a client meeting. This is confidential - don\'t discuss with anyone. Reply with the codes ASAP."',
+          description: 'Вы получили это письмо от "CEO@yourcompany-ceo.net": "Мне срочно необходимо приобрести подарочные карты на сумму 5000 рублей для встречи с клиентом. Это конфиденциальная информация — никому не рассказывайте. Ответьте, прислав коды, как можно скорее."',
           options: [
-            { text: 'Purchase the gift cards immediately', feedback: 'Never! This is a classic CEO fraud scam.', correct: false },
-            { text: 'Reply asking for more details', feedback: 'Don\'t engage! Verify through official channels.', correct: false },
-            { text: 'Check with CEO\'s assistant via Slack', feedback: 'Good approach, but reporting is better.', correct: false },
-            { text: 'Переслать на security@yourcompany.com', feedback: 'Отлично! Незамедлительно сообщайте о подозрительных письмах.', correct: true }
+            { text: 'Приобретете подарочные карты прямо сейчас!', feedback: 'Никогда! Это классическая афера с участием генерального директора.', correct: false },
+            { text: 'Ответите, запросив более подробную информацию.', feedback: 'Не вступайте в диалог! Проверяйте информацию по официальным каналам.', correct: false },
+            { text: 'Свяжитесь с помощником генерального директора через Telegram.', feedback: 'Хороший подход, но оповестить службу безопасности лучше.', correct: false },
+            { text: 'Перешлете на security@yourcompany.com', feedback: 'Отлично! Незамедлительно сообщайте о подозрительных письмах.', correct: true }
           ]
         },
         {
-          title: 'Fake LinkedIn Recruiter',
+          title: 'Фейковый рекрутер HeadHunter',
           type: 'sms',
-          description: 'SMS from unknown number: "Hi! I\'m a recruiter with amazing job opportunities. Verify your experience here: bit.ly/jobs-verify-now"',
+          description: 'SMS с неизвестного номера: "Привет! Я рекрутер, предлагающий потрясающие вакансии. Подтвердите свой опыт здесь: bit.ly/jobs-verify-now"',
           options: [
-            { text: 'Click to see the opportunities', feedback: 'Never click unexpected links!', correct: false },
-            { text: 'Text back asking for company name', feedback: 'Don\'t engage with suspicious texts.', correct: false },
-            { text: 'Check LinkedIn directly', feedback: 'Smart! Always use official platforms.', correct: true },
-            { text: 'Block and report as spam', feedback: 'Good, but checking LinkedIn first is best.', correct: false }
+            { text: 'Нажмете, чтобы посмотреть возможности', feedback: 'Никогда не переходите по неизвестным ссылкам!', correct: false },
+            { text: 'В ответном сообщении попрошу указать название компании.', feedback: 'Не отвечайте на подозрительные сообщения.', correct: false },
+            { text: 'Проверите HeadHunter напрямую.', feedback: 'Умно! Всегда используйте официальные платформы.', correct: true },
+            { text: 'Заблокируете и сообщите как о спаме.', feedback: 'Хорошо, но лучше сначала проверить HeadHunter.', correct: false }
           ]
         },
         {
-          title: 'Fake IT Support Call',
+          title: 'Ложный звонок службы технической поддержки',
           type: 'voice',
-          description: 'Caller: "This is an automated message from IT Support. Your VPN access will expire in 1 hour. Press 1 to speak with support and avoid disruption."',
+          description: 'Звонивший: «Это автоматическое сообщение от службы ИТ-поддержки. Срок действия вашего доступа к VPN истечет через 1 час. Нажмите 1, чтобы связаться со службой поддержки и избежать сбоев».',
           options: [
-            { text: 'Press 1 to talk to support', feedback: 'No! This is a vishing attempt.', correct: false },
-            { text: 'Hang up and ignore', feedback: 'Good, but reporting would be better.', correct: false },
-            { text: 'Hang up and check VPN status yourself', feedback: 'Smart, but also report it!', correct: false },
-            { text: 'Положить трубку и сообщить безопасности', feedback: 'Perfect! Report through official channels like security@yourcompany.com or Slack your security reporting channel.', correct: true }
+            { text: 'Нажмете 1, чтобы связаться со службой поддержки.', feedback: 'Нет! Это попытка фишинга.', correct: false },
+            { text: 'Положите трубку и будете игнорировать', feedback: 'Хорошо, но оповестить службу безопасности было бы лучше.', correct: false },
+            { text: 'Повесите трубку и проверите статус VPN самостоятельно.', feedback: 'Это умно, но обязательно сообщите об этом службе безопасности!', correct: false },
+            { text: 'Положить трубку и сообщить службе безопасности', feedback: 'Отлично! Сообщайте о проблемах через официальные каналы, такие как security@yourcompany.com, или через канал Slack для сообщений о нарушениях безопасности.', correct: true }
           ]
         }
       ];
@@ -2115,26 +2115,26 @@
       const scenarios = [
         {
           options: [
-            { feedback: 'Never! This is a classic CEO fraud scam.', correct: false },
-            { feedback: 'Don\'t engage! Verify through official channels.', correct: false },
-            { feedback: 'Good approach, but reporting is better.', correct: false },
-            { feedback: 'Perfect! Report suspicious emails immediately.', correct: true }
+            { feedback: 'Никогда! Это классическая афера с участием генерального директора.', correct: false },
+            { feedback: 'Не вступайте в диалог! Проверяйте информацию по официальным каналам.', correct: false },
+            { feedback: 'Хороший подход, но оповестить службу безопасности лучше.', correct: false },
+            { feedback: 'Отлично! Незамедлительно сообщайте о подозрительных письмах.', correct: true }
           ]
         },
         {
           options: [
-            { feedback: 'Never click unexpected links!', correct: false },
-            { feedback: 'Don\'t engage with suspicious texts.', correct: false },
-            { feedback: 'Smart! Always use official platforms.', correct: true },
-            { feedback: 'Good, but checking LinkedIn first is best.', correct: false }
+            { feedback: 'Никогда не переходите по неизвестным ссылкам!', correct: false },
+            { feedback: 'Не отвечайте на подозрительные сообщения.', correct: false },
+            { feedback: 'Умно! Всегда используйте официальные платформы.', correct: true },
+            { feedback: 'Хорошо, но лучше сначала проверить HeadHunter.', correct: false }
           ]
         },
         {
           options: [
-            { feedback: 'No! This is a vishing attempt.', correct: false },
-            { feedback: 'Good, but reporting would be better.', correct: false },
-            { feedback: 'Smart, but also report it!', correct: false },
-            { feedback: 'Perfect! This helps protect everyone.', correct: true }
+            { feedback: 'Нет! Это попытка фишинга.', correct: false },
+            { feedback: 'Хорошо, но оповестить службу безопасности было бы лучше.', correct: false },
+            { feedback: 'Это умно, но обязательно сообщите об этом службе безопасности!', correct: false },
+            { feedback: 'Отлично! Сообщайте о проблемах через официальные каналы, такие как security@yourcompany.com, или через канал Slack для сообщений о нарушениях безопасности.', correct: true }
           ]
         }
       ];
@@ -2181,7 +2181,7 @@
           document.getElementById('completeBtn').style.display = 'inline-flex';
           if (!gameState.achievements.includes('scenario_master')) {
             gameState.achievements.push('scenario_master');
-            showAchievement('🎯', 'Scenario Master', 'Completed all real-world scenarios!');
+            showAchievement('🎯', 'Мастер сценариев', 'Все сценарии из реальной жизни пройдены успешно!');
           }
         }
       } else {
@@ -2262,7 +2262,7 @@
       
       showSlide(8);
       launchConfetti();
-      showAchievement('🏆', 'Обучение завершено!', 'You are now a Security Champion!');
+      showAchievement('🏆', 'Обучение завершено!', 'Теперь вы — Чемпион по безопасности!');
     }
     
     function launchConfetti() {
@@ -2447,13 +2447,13 @@
         } else if (action === 'delete') {
           if (feedbackDiv) {
             feedbackDiv.innerHTML = `<div class="feedback warning" style="display:block;">
-              ⚠️ Deleting is okay, but reporting helps protect your colleagues too!
+              ⚠️ Удалять сообщения — это нормально, но сообщение о нарушениях также помогает защитить ваших коллег!
             </div>`;
           }
         } else if (action === 'click') {
           if (feedbackDiv) {
             feedbackDiv.innerHTML = `<div class="feedback incorrect" style="display:block;">
-              ❌ Never click suspicious links! This could have compromised your account.
+              ❌ Никогда не переходите по подозрительным ссылкам! Это могло поставить под угрозу вашу учетную запись.
             </div>`;
           }
         }
@@ -2469,7 +2469,7 @@
         if (action === 'verify') {
           if (feedbackDiv) {
             feedbackDiv.innerHTML = `<div class="feedback correct" style="display:block;">
-              ✅ Perfect! Always verify through official channels. Report to security@yourcompany.com or Slack your security reporting channel.
+              ✅ Отлично! Всегда проверяйте информацию через официальные каналы. Сообщайте о проблемах безопасности по адресу security@yourcompany.com или через канал Slack для сообщений о нарушениях безопасности.
             </div>`;
           }
           gameState.smsComplete = true;
@@ -2481,13 +2481,13 @@
         } else if (action === 'ignore') {
           if (feedbackDiv) {
             feedbackDiv.innerHTML = `<div class="feedback warning" style="display:block;">
-              ⚠️ Good instinct, but there's a better option!
+              ⚠️ Хорошая интуиция, но есть вариант получше!
             </div>`;
           }
         } else if (action === 'click') {
           if (feedbackDiv) {
             feedbackDiv.innerHTML = `<div class="feedback incorrect" style="display:block;">
-              ❌ Never click links in unexpected texts!
+              ❌ Никогда не переходите по ссылкам!
             </div>`;
           }
         }
@@ -2628,19 +2628,19 @@
         } else if (action === 'hangup') {
           if (feedbackDiv) {
             feedbackDiv.innerHTML = `<div class="feedback warning" style="display:block;">
-              ⚠️ Good instinct! But what's the BEST action to take after hanging up?
+              ⚠️ Отличная интуиция! Но что ЛУЧШЕ всего предпринять после того, как вы повесили трубку?
             </div>`;
           }
         } else if (action === 'question') {
           if (feedbackDiv) {
             feedbackDiv.innerHTML = `<div class="feedback warning" style="display:block;">
-              ⚠️ Good thinking, but it's safer to hang up and verify independently.
+              ⚠️ Хорошая идея, но безопаснее повесить трубку и проверить всё самостоятельно.
             </div>`;
           }
         } else if (action === 'share') {
           if (feedbackDiv) {
             feedbackDiv.innerHTML = `<div class="feedback incorrect" style="display:block="">
-              ❌ NEVER share MFA codes! IT will never ask for them.
+              ❌ НИКОГДА не сообщайте коды многофакторной аутентификации! Система никогда их не запросит.
             </div>`;
           }
         }
@@ -2745,7 +2745,7 @@
           const feedbackDiv = document.getElementById('callFeedback');
           if (feedbackDiv) {
             feedbackDiv.innerHTML = `<div class="feedback correct" style="display:block;">
-              ✅ Good decision! When in doubt, decline and verify through official channels.
+              ✅ Отличное решение! В случае сомнений лучше отказаться и уточнить информацию по официальным каналам.
             </div>`;
           }
           // Hide initial call buttons
@@ -2767,28 +2767,28 @@
           if (buttons.length > choice && choice !== undefined) {
             // Show the feedback
             const scenarios = [
-              {
+             {
                 options: [
-                  { feedback: 'Never! This is a classic CEO fraud scam.', correct: false },
-                  { feedback: 'Don\'t engage! Verify through official channels.', correct: false },
-                  { feedback: 'Good approach, but reporting is better.', correct: false },
-                  { feedback: 'Perfect! Report suspicious emails immediately.', correct: true }
+                  { feedback: 'Никогда! Это классическая афера с участием генерального директора.', correct: false },
+                  { feedback: 'Не вступайте в диалог! Проверяйте информацию по официальным каналам.', correct: false },
+                  { feedback: 'Хороший подход, но оповестить службу безопасности лучше.', correct: false },
+                  { feedback: 'Отлично! Незамедлительно сообщайте о подозрительных письмах.', correct: true }
                 ]
               },
               {
                 options: [
-                  { feedback: 'Never click unexpected links!', correct: false },
-                  { feedback: 'Don\'t engage with suspicious texts.', correct: false },
-                  { feedback: 'Smart! Always use official platforms.', correct: true },
-                  { feedback: 'Good, but checking LinkedIn first is best.', correct: false }
+                  { feedback: 'Никогда не переходите по неизвестным ссылкам!', correct: false },
+                  { feedback: 'Не отвечайте на подозрительные сообщения.', correct: false },
+                  { feedback: 'Умно! Всегда используйте официальные платформы.', correct: true },
+                  { feedback: 'Хорошо, но лучше сначала проверить HeadHunter.', correct: false }
                 ]
               },
               {
                 options: [
-                  { feedback: 'No! This is a vishing attempt.', correct: false },
-                  { feedback: 'Good, but reporting would be better.', correct: false },
-                  { feedback: 'Smart, but also report it!', correct: false },
-                  { feedback: 'Perfect! This helps protect everyone.', correct: true }
+                  { feedback: 'Нет! Это попытка фишинга.', correct: false },
+                  { feedback: 'Хорошо, но оповестить службу безопасности было бы лучше.', correct: false },
+                  { feedback: 'Это умно, но обязательно сообщите об этом службе безопасности!', correct: false },
+                  { feedback: 'Отлично! Сообщайте о проблемах через официальные каналы, такие как security@yourcompany.com, или через канал Slack для сообщений о нарушениях безопасности.', correct: true }
                 ]
               }
             ];
