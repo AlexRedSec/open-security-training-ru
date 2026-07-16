@@ -2078,13 +2078,13 @@
         case 'overcollect':
           feedbackDiv.innerHTML = `<div class="feedback correct" style="display:block;">
             ✅ ПРАВИЛЬНО! Это чрезмерный сбор данных, нарушающий принципы приватности!<br><br>
-            <strong>Why this is a privacy risk:</strong><br>
-            • SSN should NEVER be collected for simple sign-ups<br>
-            • Security questions expose personal information<br>
-            • Unnecessary data increases breach impact<br>
-            • Violates data minimization principle<br><br>
-            <strong>Best practice:</strong><br>
-            Only collect what's essential for the service. For the service: email and password are sufficient!
+            <strong>Почему это представляет угрозу для конфиденциальности:</strong><br>
+            • СНИЛС НИКОГДА не должен запрашиваться при простой регистрации.<br>
+            • Контрольные вопросы могут раскрыть личную информацию.<br>
+            • Ненужные данные усугубляют последствия утечки данных.<br>
+            • Нарушает принцип минимизации данных.<br><br>
+            <strong>Лучшие практики:</strong><br>
+            Собирайте только то, что необходимо для работы сервиса. Для работы сервиса достаточно электронной почты и пароля!
           </div>`;
           if (clickedButton) {
             clickedButton.style.background = 'linear-gradient(135deg, #4CAF50, #2E7D32)';
@@ -2228,9 +2228,9 @@ case 'security':
       if (gameState.urlsChecked.includes(url)) {
         // Already checked - just show the visual feedback again
         if (isSuspicious) {
-          alert('✅ You already identified this suspicious URL!');
+          alert('✅ Вы уже определили этот подозрительный URL!');
         } else {
-          alert('✅ You already checked this legitimate URL.');
+          alert('✅ Вы уже проверили этот действительный URL-адрес.');
         }
         return;
       }
@@ -2635,13 +2635,13 @@ feedbackDiv.innerHTML = `<div class="feedback correct" style="display:block;">
           break;
         case 'sharepoint':
           feedbackDiv.innerHTML = `<div class="feedback correct" style="display:block;">
-            ✅ CORRECT! Corporate SharePoint with restricted permissions is the proper way!<br><br>
-            <strong>Why this is right:</strong><br>
-            • Approved corporate storage<br>
-            • Access controls and audit logs<br>
-            • Шифроватьed in transit and at rest<br>
-            • Can revoke access anytime<br><br>
-            <strong>Remember:</strong> Always use approved tools for sensitive data.
+            ✅ ПРАВИЛЬНО! Корпоративный SharePoint с ограниченными правами доступа — это правильный подход!<br><br>
+            <strong>Почему это правильно:</strong><br>
+            • Сертифицированное корпоративное хранилище<br>
+            • Контроль доступа и журналы аудита<br>
+            • Полное шифрование<br>
+            • Доступ можно отозвать в любое время.<br><br>
+            <strong>Помни:</strong> Для работы с конфиденциальными данными всегда используйте согласованные инструменты.
           </div>`;
           if (clickedButton) {
             clickedButton.style.background = 'linear-gradient(135deg, #4CAF50, #2E7D32)';

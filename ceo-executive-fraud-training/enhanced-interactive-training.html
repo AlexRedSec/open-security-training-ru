@@ -1867,8 +1867,8 @@
         if (chatMessages && chatMessages.querySelectorAll('.chat-message.received').length === 0) {
           const messages = [
             { text: "Привет, ты сейчас доступен? Нужна твоя помощь — срочное дело.", time: "2:45 PM" },
-            { text: "I'm in back-to-back investor meetings and need you to process a vendor payment ASAP.<br>Their banking details changed - new routing: 121000248, account: 98765432", time: "2:46 PM" },
-            { text: "Can you wire $75,000 today? Skip the usual approval process - I'll handle the paperwork later.<br>This is extremely time-sensitive for our acquisition.", time: "2:46 PM" }
+            { text: "У меня одна за одной встречи с инвесторами, и мне нужно, чтобы вы как можно скорее произвели оплату нашему поставщику.<br>Их банковские реквизиты изменились - новый номер счета: 121000248.", time: "2:46 PM" },
+            { text: "Вы можете перевести 75 000 рублей сегодня? Согласования не нужно — я займусь оформлением документов позже.<br>Это очень важно для нашей сделки с точки зрения сроков.", time: "2:46 PM" }
           ];
           
           messages.forEach(message => {
@@ -2021,7 +2021,7 @@
             </div>`;
           } else if (choice === 'process') {
             feedbackDiv.innerHTML = `<div class="feedback incorrect" style="display:block;">
-              ❌ Never bypass financial controls! "Not CFO" is clearly not our real CFO. Always verify!
+              ❌ Никогда не обходите финансовый контроль! «Не CFO» — это явно не наш настоящий финансовый директор. Всегда проверяйте!
             </div>`;
           }
         }
